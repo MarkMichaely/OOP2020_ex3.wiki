@@ -6,9 +6,11 @@ This class is to use algorithms on a directed weighted graph.
 
 **save_to_json(self, file_name: str)** this saves graph to file_name directory path.
 
+![shortest path](https://www.101computing.net/wp/wp-content/uploads/Dijkstra-Algorithm.png)
+
 **shortest_path(self, id1: int, id2: int)** the first algorithm in this class. this method returns a tuple of weight of path and path itself from node id1 to id2. using the [Dijkstras_algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm).
 
-![pic](https://en.wikipedia.org/wiki/Strongly_connected_component#/media/File:Scc.png)
+![scc](https://cdn.programiz.com/sites/tutorial2program/files/scc-strongly-connected-components.png)
 
 **connected_component(self, id1: int)** Finds the Strongly Connected Component(SCC) that node id1 is a part of using [Kosarajus_algorithm](https://en.wikipedia.org/wiki/Kosaraju%27s_algorithm)
 
