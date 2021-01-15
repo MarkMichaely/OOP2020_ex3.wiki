@@ -1,4 +1,7 @@
-this page is to show comparison between Networkx library functions and my python program.
+this page is to show comparison between Networkx library functions and my python program with my computer specs:
+
+i7-4790 CPU @ 3.6GHz
+16Gb RAM
 
 ![exek](https://github.com/MarkMichaely/OOP2020_ex3/blob/main/pictures%20for%20wiki/exel.png)
 
